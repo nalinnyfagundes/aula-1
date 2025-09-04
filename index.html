@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lobos e Raposas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #121823;
+      --muted: #8aa0b4;
+      --text: #e6eef7;
+      --accent: #4cc9f0;
+      --accent-2: #90e0ef;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: var(--text); background: radial-gradient(1000px 600px at 75% -100px, rgba(76,201,240,.15), transparent), var(--bg); }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { position: sticky; top: 0; backdrop-filter: saturate(180%) blur(10px); background: rgba(11,15,20,.6); border-bottom: 1px solid rgba(255,255,255,.06); }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    .hero { display: grid; gap: 16px; align-items: center; grid-template-columns: 1fr; padding-block: 18px; }
+    .badge { display: inline-block; padding: 6px 10px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; color: var(--muted); font-weight: 600; letter-spacing: .02em; }
+    h1 { font-size: clamp(28px, 4vw, 44px); margin: 8px 0; line-height: 1.1; }
+    p.lead { color: var(--muted); font-size: clamp(16px, 2vw, 18px); max-width: 70ch; }
+
+    .grid { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 26px; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.08); border-radius: 18px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+    .card h2 { margin-top: 0; font-size: 22px; }
+    .muted { color: var(--muted); }
+
+    .gallery { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    figure { margin: 0; background: var(--card); border: 1px solid rgba(255,255,255,.08); border-radius: 16px; overflow: hidden; }
+    figure img { display: block; width: 100%; height: 260px; object-fit: cover; }
+    figure figcaption { padding: 10px 14px; font-size: 14px; color: var(--muted); border-top: 1px solid rgba(255,255,255,.06); }
+
+    .compare { width: 100%; border-collapse: collapse; }
+    .compare th, .compare td { text-align: left; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .compare th { color: var(--accent); font-weight: 700; }
+
+    footer { margin-top: 40px; border-top: 1px solid rgba(255,255,255,.08); color: var(--muted); }
+
+    @media (min-width: 720px) {
+      .hero { grid-template-columns: 1.2fr .8fr; }
+      .grid { grid-template-columns: repeat(3, 1fr); }
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="badge">Fauna • Canídeos</span>
+      <h1>Lobos e Raposas</h1>
+      <p class="lead">Um site simples e responsivo sobre duas espécies fascinantes da família <em>Canidae</em>. Use este projeto diretamente no VSCode – é só salvar como <strong>index.html</strong> e abrir no seu navegador.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid">
+      <article class="card">
+        <h2>O Lobo (<em>Canis lupus</em>)</h2>
+        <p class="muted">Os lobos são predadores sociais que vivem em alcateias, com complexa comunicação por uivos, marcações e linguagem corporal. O habitat vai de florestas boreais a tundras e montanhas. Dieta predominantemente carnívora.</p>
+      </article>
+      <article class="card">
+        <h2>A Raposa (<em>Vulpes vulpes</em>)</h2>
+        <p class="muted">Raposas são altamente adaptáveis, solitárias na maior parte do tempo e onívoras. Encontradas em áreas rurais e urbanas, são conhecidas pela astúcia e pelo focinho fino e cauda espessa ("ponta branca").</p>
+      </article>
+      <article class="card">
+        <h2>Curiosidades</h2>
+        <ul class="muted">
+          <li>Ambos pertencem à família Canidae, mas ocupam nichos ecológicos diferentes.</li>
+          <li>Os uivos do lobo podem ser ouvidos a quilômetros e ajudam a coordenar a alcateia.</li>
+          <li>Raposas usam tocas (as "madrigueras") e armazenam alimento para mais tarde.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section style="margin-top:28px">
+      <h2>Galeria (2 imagens)</h2>
+      <div class="gallery">
+        <!-- IMG 1: Lobo (domínio público - NPS / Wikimedia Commons) -->
+        <figure>
+          <img src="lobo.jpg" alt="Lobo cinzento em ambiente natural" loading="lazy" />
+          <figcaption>Lobo cinzento — foto de domínio público (NPS / Wikimedia Commons).</figcaption>
+        </figure>
+
+        <!-- IMG 2: Raposa-vermelha (domínio público / Wikimedia Commons) -->
+        <figure>
+          <img src="raposa-do-artico.webp" alt="Raposa-vermelha em close" loading="lazy" />
+          <figcaption>Raposa-vermelha — imagem de domínio público (Wikimedia Commons).</figcaption>
+        </figure>
+      </div>
+      <p class="muted" style="margin-top:10px">Se preferir usar imagens locais, salve-as na pasta <code>img/</code> e troque os <code>src</code> pelos seus arquivos (ex.: <code>img/lobo.jpg</code> e <code>img/raposa.jpg</code>).</p>
+    </section>
+
+    <section style="margin-top:28px">
+      <h2>Comparação rápida</h2>
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>Aspecto</th>
+            <th>Lobos</th>
+            <th>Raposas</th>
+          </tr>
+        </thead>
+        <tbody class="muted">
+          <tr>
+            <td>Tamanho</td>
+            <td>Maiores (20–80 kg, dependendo da subespécie)</td>
+            <td>Menores (2–14 kg, espécie mais comum: <em>V. vulpes</em>)</td>
+          </tr>
+          <tr>
+            <td>Comportamento social</td>
+            <td>Alcateias estruturadas</td>
+            <td>Geralmente solitárias ou em pequenos grupos familiares</td>
+          </tr>
+          <tr>
+            <td>Alimentação</td>
+            <td>Carnívoros (ungulados e outros vertebrados)</td>
+            <td>Onívoras (roedores, insetos, frutas, lixo urbano)</td>
+          </tr>
+          <tr>
+            <td>Habitat</td>
+            <td>Florestas, taigas, tundras e montanhas</td>
+            <td>Campos, bordas de florestas e até cidades</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section style="margin-top:28px" class="muted">
+      <p><strong>Créditos das imagens:</strong> 
+        <a href="https://commons.wikimedia.org/wiki/File:Wolf_(5727649211).jpg" target="_blank" rel="noopener">Wolf (5727649211).jpg</a> — domínio público; 
+        <a href="https://commons.wikimedia.org/wiki/File:Red_fox_detailed_photo.jpg" target="_blank" rel="noopener">Red fox detailed photo.jpg</a> — domínio público.
+      </p>
+    </section>
+
+    <footer class="wrap">
+      <p>Feito com ♥ para estudo — você pode editar este arquivo no VSCode e personalizar como quiser.</p>
+    </footer>
+  </main>
+</body>
+</html>
